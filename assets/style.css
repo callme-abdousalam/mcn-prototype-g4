@@ -291,3 +291,4 @@ figure.work{margin:0}
  .event{grid-template-columns:1fr!important}
 }
 @media (max-width:360px){.event>*{grid-column:1/-1!important}.event .date{justify-self:start;padding:8px 14px}}
+main p a:not(.btn),main li a:not(.btn){color:#8E3E1A}
