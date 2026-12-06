@@ -290,3 +290,4 @@ figure.work{margin:0}
  .stack,.split>*,.grid>*{min-width:0}
  .event{grid-template-columns:1fr!important}
 }
+@media (max-width:360px){.event>*{grid-column:1/-1!important}.event .date{justify-self:start;padding:8px 14px}}
