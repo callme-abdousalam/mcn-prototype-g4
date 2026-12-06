@@ -244,9 +244,9 @@ figure.work{margin:0}
 .work:hover .work-open img{transform:scale(1.1)}
 .work-cap{pointer-events:none}.work-cap a{pointer-events:auto}
 .lightbox .lb-close{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:30px;line-height:1;cursor:pointer}
-.info-list .v,.v{overflow-wrap:anywhere}
+.info-list .v,.v{overflow-wrap:break-word}
 @media (max-width:360px){
- body{overflow-wrap:anywhere}
+ body{overflow-wrap:break-word}
  .header .bar{gap:8px;padding:6px 6px 6px 8px!important}
  .header .bar .brand{gap:6px}
  .brand-mark{width:30px;height:30px}
@@ -274,4 +274,19 @@ figure.work{margin:0}
  .lang-switch{margin-right:4px;padding:3px}
  .lang-switch button{padding:6px 5px;font-size:11px}
  .menu-btn{padding:9px 9px}
+}
+@media (max-width:360px){
+ .info-list div{flex-direction:column;gap:2px}
+ .info-list .v{text-align:left}
+ table.price,table.price tbody,table.price tr,table.price td{display:block;width:100%}
+ table.price tr:first-child{display:none}
+ table.price td{border-bottom:0;padding:4px 0}
+ table.price tr{border-bottom:1px solid var(--line);padding:8px 0}
+ table.price td.p{white-space:normal}
+}
+@media (max-width:360px){
+ h1{font-size:30px!important}h2{font-size:24px!important}h3{font-size:18px!important}
+ h1,h2,h3,.eyebrow,.crumbs,.small{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+ .stack,.split>*,.grid>*{min-width:0}
+ .event{grid-template-columns:1fr!important}
 }
