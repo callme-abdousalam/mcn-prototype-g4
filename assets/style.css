@@ -230,3 +230,35 @@ a.card:hover{transform:translateY(-6px)}
 .footer .foot-h{font-family:var(--display);font-size:18px;margin:0 0 12px;font-weight:600;color:var(--indigo)}
 .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .btn.wa,.wa{background:#157A41}.btn.wa:hover{background:#0F6534}
+
+/* ---- Accessibilité, séance 6 (06/12/2026) ---- */
+.skip{position:absolute;left:-9999px;top:8px;z-index:2000;background:var(--indigo);color:#fff;padding:10px 16px;border-radius:10px;font-weight:800}
+.skip:focus{left:12px}
+main:focus{outline:none}
+.quick .go,.expo .go{color:#8E3E1A}
+.dark .callout,.dark p.callout{color:var(--ink)!important}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--copper-2);outline-offset:2px}
+figure.work{margin:0}
+.work-open{all:unset;display:block;width:100%;height:100%;cursor:zoom-in}
+.work-open:focus-visible{outline:3px solid var(--copper-2);outline-offset:-3px;border-radius:16px}
+.work:hover .work-open img{transform:scale(1.1)}
+.work-cap{pointer-events:none}.work-cap a{pointer-events:auto}
+.lightbox .lb-close{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:30px;line-height:1;cursor:pointer}
+.info-list .v,.v{overflow-wrap:anywhere}
+@media (max-width:360px){
+ body{overflow-wrap:anywhere}
+ .header .bar{gap:8px;padding:6px 6px 6px 8px!important}
+ .header .bar .brand{gap:6px}
+ .brand-mark{width:30px;height:30px}
+ .brand-name{font-size:12.5px;max-width:7.5em}
+ .menu-btn{padding:9px 10px}
+ .menu-btn .mb-t{display:none}
+ .eyebrow{letter-spacing:.04em}
+ table.price th{letter-spacing:0;font-size:12px}
+ table.price th,table.price td{padding:10px 6px}
+ table.price td.p{white-space:normal}
+ .wrap{padding-left:14px;padding-right:14px}
+}
+
+@media (max-width:360px){.form input,.form select,.form textarea{min-width:0;max-width:100%;width:100%;box-sizing:border-box}.form{grid-template-columns:1fr!important}.form .full,.form label{min-width:0}}
+.works{grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}
