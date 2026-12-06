@@ -262,3 +262,16 @@ figure.work{margin:0}
 
 @media (max-width:360px){.form input,.form select,.form textarea{min-width:0;max-width:100%;width:100%;box-sizing:border-box}.form{grid-template-columns:1fr!important}.form .full,.form label{min-width:0}}
 .works{grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}
+@media (max-width:360px){
+ .header .bar .brand-name{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;max-width:none}
+ .header .bar .brand-mark{width:36px;height:36px}
+ .header .bar{flex-wrap:nowrap}
+ body .header .bar *{overflow-wrap:normal}
+}
+@media (max-width:360px){
+ .header .bar .brand{flex:none}
+ .header .bar .brand-mark{width:30px;height:30px}
+ .lang-switch{margin-right:4px;padding:3px}
+ .lang-switch button{padding:6px 5px;font-size:11px}
+ .menu-btn{padding:9px 9px}
+}
