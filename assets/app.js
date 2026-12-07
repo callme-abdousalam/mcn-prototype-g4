@@ -41,7 +41,10 @@
     document.head.appendChild(s);
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag("js", new Date()); window.gtag("config", GA4_ID);
+    window.gtag("js", new Date());
+    // ?ga_debug=1 dans l'adresse : les événements apparaissent dans GA4 > Admin > DebugView
+    var dbg = /[?&]ga_debug=1/.test(location.search);
+    window.gtag("config", GA4_ID, dbg ? { debug_mode: true } : {});
     queue.forEach(function (e) { window.gtag("event", e[0], e[1]); }); queue = [];
   }
   var consent = null;
